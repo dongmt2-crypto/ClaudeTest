@@ -1,28 +1,32 @@
 # Landing page cá nhân
 
-Trang giới thiệu cá nhân một cột, thuần HTML/CSS/JS, thiết kế sẵn để làm việc cùng Claude Code.
+Trang giới thiệu cá nhân một cột, thuần HTML/CSS, không JavaScript, thiết kế sẵn để làm việc cùng Claude Code.
 
 ## Chạy thử
 ```bash
-python3 -m http.server 8000
+python -m http.server 8000   # macOS/Linux: python3
 ```
 Mở http://localhost:8000.
 
 ## Tùy biến nhanh
-1. Sửa tên, mô tả, dự án trong `index.html` (đã có sẵn nội dung mẫu).
+1. Sửa tên, mô tả, dự án trong `index.html`.
 2. Đổi màu ở khối `:root` trong `assets/style.css`.
-3. Thay email và các liên kết trong mục `#lien-he`.
+3. Thay các liên kết trong mục `#lien-he`.
 
 ## Làm việc với Claude Code
+Mở thư mục dự án rồi chạy:
 ```bash
-cd landing-ca-nhan
 claude
 ```
 Lệnh có sẵn: `/new-section`, `/update-content`, `/audit`.
 Subagent: `design-reviewer`, `copywriter`. Chi tiết ở `CLAUDE.md`.
 
 ## Triển khai
-Đẩy lên GitHub, vào Settings, Pages, chọn nhánh `main` và thư mục gốc.
+Khuyến nghị dùng Cloudflare Pages: kết nối repo GitHub, nhánh `main`, thư mục gốc, không cần lệnh build. File `_headers` đặt cache và tắt biến đổi ảnh.
+
+Cũng có thể dùng GitHub Pages (Settings, Pages, nhánh `main`, thư mục gốc), nhưng GitHub Pages bỏ qua `_headers`.
+
+`assets/*` được cache 1 giờ. Nếu cần người xem thấy CSS mới ngay, đổi tên file (ví dụ `style.v2.css`) và cập nhật `index.html`.
 
 ## Giấy phép
 MIT

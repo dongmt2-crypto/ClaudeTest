@@ -1,11 +1,11 @@
 :root{
   --bg:#E9EFE6; --ink:#14302B; --muted:#4D6560; --line:#B9C8BE;
-  --accent:#F2B632; --accent-ink:#14302B; --status:#257A47;
+  --accent:#F2B632; --accent-ink:#14302B;
   --display:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Be Vietnam Pro",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#10231F; --ink:#E9EFE6; --muted:#9FB5AC; --line:#2C4540; --accent:#F2B632; --accent-ink:#10231F; --status:#2E9E5B}
+  :root{--bg:#10231F; --ink:#E9EFE6; --muted:#9FB5AC; --line:#2C4540; --accent:#F2B632; --accent-ink:#10231F}
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -32,9 +32,6 @@ h3{font:500 1.35rem var(--display);margin:0 0 .4rem}
 .btn{display:inline-block;padding:.85rem 1.5rem;background:var(--accent);color:var(--accent-ink);font-weight:500;text-decoration:none;border-radius:.4rem;border:2px solid var(--accent);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.status{margin-top:3rem;color:var(--muted);font-size:.95rem;display:flex;align-items:center;gap:.6rem}
-.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--status);animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.35}}
 .projects{list-style:none;padding:0;margin:0;display:grid}
 .projects li{display:grid;grid-template-columns:1fr 2fr;gap:.5rem 2rem;padding-block:1.75rem;border-bottom:1px solid var(--line)}
 .projects li:first-child{padding-top:0}
@@ -43,7 +40,7 @@ h3{font:500 1.35rem var(--display);margin:0 0 .4rem}
 .skills div{display:grid;grid-template-columns:1fr 2fr;gap:2rem}
 dt{font:500 1.35rem var(--display)}dd{margin:0;color:var(--muted)}
 .contact p{max-width:34rem;color:var(--muted)}
-.links{display:flex;gap:1.5rem;margin-top:2rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;margin-top:2rem}
 footer{padding-block:2rem 3rem;color:var(--muted);font-size:.9rem}
 @media (max-width:640px){.projects li,.skills div{grid-template-columns:1fr}.projects span{grid-column:1}nav{gap:1rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}

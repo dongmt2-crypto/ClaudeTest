@@ -1,6 +1,23 @@
 # Changelog
 
-## [Unreleased] - 2026-11-15
+## [Unreleased] - 2026-11-23
+### Xoá
+- `site.zip` (bản chụp cũ của repo, 2,7 MB)
+- `assets/main.js` và thẻ `<script>`: đồng hồ không còn phần tử `#clock`
+- CSS không dùng: `.status`, `.dot`, `@keyframes pulse`, biến `--status`
+### Thay đổi
+- Ảnh chân dung chuyển sang `DongMT.webp` (289 KB còn 91 KB)
+- `_headers`: `assets/*` cache 1 giờ thay vì 1 năm `immutable`, tránh kẹt CSS cũ sau deploy
+- Thống nhất số người đăng ký: meta description không còn ghi "111.000"
+- Viết lại đoạn giới thiệu hero thành câu ngắn; mô tả dự án ghi rõ "Tự xây dựng"
+- Link Blog dùng `https://`; footer "© 2026 DongMT"
+- `.links` tự xuống dòng trên màn hình hẹp
+- Cập nhật `CLAUDE.md`, `README.md`, `docs/DESIGN.md` (gồm cỡ tiêu đề hero), `docs/CONTENT.md` cho khớp code; thêm quyền `python -m http.server`
+### Thêm
+- Favicon SVG `assets/favicon.svg`
+- Thẻ Open Graph cơ bản (`og:type`, `og:locale`, `og:title`, `og:description`)
+
+## [1.1.0] - 2026-11-20
 ### Thay đổi
 - Xoá mục "Hành trình" và liên kết nav tương ứng; xoá style `.timeline`
 - Sửa trailing whitespace trong `index.html`
