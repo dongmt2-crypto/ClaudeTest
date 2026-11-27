@@ -4,6 +4,10 @@
 ### Thay đổi
 - Chuyển `/audit`, `/new-section`, `/update-content` từ `.claude/commands/` sang skill ở `.claude/skills/<tên>/SKILL.md`; viết lại mô tả để Claude tự dùng khi phù hợp
 - Skill `audit` được phép gọi subagent `design-reviewer` (thêm `Agent` vào `allowed-tools`)
+### Thêm
+- `scripts/audit_agent.py`: chạy skill `/audit` bằng Claude Agent SDK (Python), chỉ cấp quyền đọc và kiểm tra; `.venv/` vào `.gitignore`
+- `scripts/audit-agent.mts` + `scripts/package.json`: bản TypeScript tương đương (`npm run audit`, `npm run typecheck`)
+- `.mcp.json`: GitHub MCP server (remote), token đọc từ biến môi trường `GITHUB_PERSONAL_ACCESS_TOKEN`
 
 ## [1.2.0] - 2026-11-23
 ### Xoá

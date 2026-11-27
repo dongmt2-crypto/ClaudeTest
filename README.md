@@ -21,6 +21,27 @@ claude
 Skill có sẵn ở `.claude/skills/`: `/new-section`, `/update-content`, `/audit`. Gõ lệnh để gọi trực tiếp, hoặc để Claude tự dùng khi yêu cầu phù hợp.
 Subagent: `design-reviewer`, `copywriter`. Chi tiết ở `CLAUDE.md`.
 
+## Chạy audit tự động (Claude Agent SDK)
+Chạy skill `/audit` mà không cần mở Claude Code, ví dụ trước khi commit hoặc trong CI. Script chỉ đọc và kiểm tra, không sửa file. Có hai bản giống nhau, chọn một.
+
+**TypeScript** (Node 23.6+, chạy thẳng file `.mts`, không cần build):
+```powershell
+cd scripts
+npm install
+$env:ANTHROPIC_API_KEY = "sk-ant-..."
+npm run audit
+```
+
+**Python**:
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r scripts/requirements.txt
+$env:ANTHROPIC_API_KEY = "sk-ant-..."
+python scripts/audit_agent.py
+```
+Cần API key từ https://platform.claude.com (tính phí theo lượt dùng, tách khỏi gói Claude). Mã thoát 0 là chạy xong, 1 là có lỗi.
+
 ## Triển khai
 Khuyến nghị dùng Cloudflare Pages: kết nối repo GitHub, nhánh `main`, thư mục gốc, không cần lệnh build. File `_headers` đặt cache và tắt biến đổi ảnh.
 

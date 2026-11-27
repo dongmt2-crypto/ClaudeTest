@@ -1,0 +1,16 @@
+{
+  "name": "landing-audit-agent",
+  "scripts": {
+    "audit": "node audit-agent.mts",
+    "typecheck": "tsc --noEmit --strict --module nodenext --target es2022 --skipLibCheck audit-agent.mts"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.332"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

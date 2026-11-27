@@ -10,6 +10,7 @@ Site tĩnh, không build step, không framework, không JavaScript. Mở `index.
 - `DongMT.webp` — ảnh chân dung ở hero (600×800)
 - `_headers` — cache và tắt biến đổi ảnh trên Cloudflare Pages
 - `index2.html` — trang Portal riêng, không theo hệ thống thiết kế của landing page
+- `scripts/` — công cụ dev, không phải một phần của trang: `audit-agent.mts` (TypeScript) và `audit_agent.py` (Python) chạy `/audit` bằng Claude Agent SDK
 - `docs/DESIGN.md` — token, typography, nguyên tắc thiết kế (đọc trước khi sửa CSS)
 - `docs/CONTENT.md` — giọng văn và quy tắc viết nội dung
 
