@@ -18,7 +18,7 @@ Mở thư mục dự án rồi chạy:
 ```bash
 claude
 ```
-Lệnh có sẵn: `/new-section`, `/update-content`, `/audit`.
+Skill có sẵn ở `.claude/skills/`: `/new-section`, `/update-content`, `/audit`. Gõ lệnh để gọi trực tiếp, hoặc để Claude tự dùng khi yêu cầu phù hợp.
 Subagent: `design-reviewer`, `copywriter`. Chi tiết ở `CLAUDE.md`.
 
 ## Triển khai

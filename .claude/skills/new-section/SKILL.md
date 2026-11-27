@@ -1,5 +1,6 @@
 ---
-description: Thêm một mục mới vào landing page theo đúng hệ thống thiết kế
+name: new-section
+description: Thêm một mục (section) mới vào landing page theo đúng hệ thống thiết kế và giọng văn. Dùng khi người dùng muốn thêm phần, mục, khối nội dung mới như "Bài viết", "Chứng chỉ", "Dịch vụ".
 argument-hint: <tên mục> [mô tả nội dung]
 allowed-tools: Read, Edit
 ---

@@ -1,6 +1,11 @@
 # Changelog
 
-## [Unreleased] - 2026-11-23
+## [Unreleased] - 2026-11-27
+### Thay đổi
+- Chuyển `/audit`, `/new-section`, `/update-content` từ `.claude/commands/` sang skill ở `.claude/skills/<tên>/SKILL.md`; viết lại mô tả để Claude tự dùng khi phù hợp
+- Skill `audit` được phép gọi subagent `design-reviewer` (thêm `Agent` vào `allowed-tools`)
+
+## [1.2.0] - 2026-11-23
 ### Xoá
 - `site.zip` (bản chụp cũ của repo, 2,7 MB)
 - `assets/main.js` và thẻ `<script>`: đồng hồ không còn phần tử `#clock`

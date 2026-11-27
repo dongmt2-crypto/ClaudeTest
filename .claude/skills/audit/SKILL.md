@@ -1,6 +1,7 @@
 ---
-description: Kiểm tra chất lượng trang trước khi commit
-allowed-tools: Read, Bash(npx --yes html-validate:*), Bash(git diff:*)
+name: audit
+description: Kiểm tra chất lượng landing page (HTML hợp lệ, token màu, truy cập, thiết kế) trước khi commit. Dùng sau mỗi lần sửa index.html hoặc assets/, hoặc khi người dùng nhờ rà soát, kiểm tra, audit trang.
+allowed-tools: Read, Grep, Agent, Bash(npx --yes html-validate:*), Bash(git diff:*)
 ---
 Thực hiện lần lượt:
 
