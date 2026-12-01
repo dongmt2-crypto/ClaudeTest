@@ -19,5 +19,20 @@
       "Bash(git push --force:*)",
       "Read(.env*)"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-page.mjs\"",
+            "timeout": 60,
+            "statusMessage": "Kiểm tra HTML và màu CSS..."
+          }
+        ]
+      }
+    ]
   }
 }
